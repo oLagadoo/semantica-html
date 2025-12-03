@@ -1,0 +1,13 @@
+Como o WAI-ARIA ajudou no resultado
+
+O WAI-ARIA deixou o código bem mais acessível, porque ele ajuda leitores de tela a entender melhor
+ o que cada parte da página faz. Com aria-label e aria-labelledby, consegui deixar botões e seções
+ mais claros, mesmo quando o HTML sozinho não explicava tudo. No fim, a navegação ficou mais
+ organizada para quem usa tecnologias assistivas.
+
+Justificativa das escolhas de tags
+
+Usei as tags semânticas porque elas organizam melhor o conteúdo e mostram exatamente o papel de
+ cada parte da página. Por exemplo, <header> e <nav> deixam claro onde começa a navegação, <main>
+ separa o conteúdo principal e <article> identifica cada notícia. Além de deixar o código mais limpo,
+ isso facilita a vida dos leitores de tela e de quem for mexer no projeto depois.
